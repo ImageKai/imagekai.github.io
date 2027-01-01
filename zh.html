@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="沈锴博士的个人科研主页：计算机视觉、三维重建、深度学习及农业人工智能。">
+<meta name="theme-color" content="#f8faf9"><title>沈锴 博士 | 个人科研主页</title>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="zh-CN" href="https://imagekai.github.io/zh.html"><link rel="alternate" hreflang="en" href="https://imagekai.github.io/">
+</head>
+<body>
+<a class="skip" href="#main">跳转至正文</a>
+<header class="site-header">
+<div class="header-inner"><a class="brand" href="#home">沈锴<span>.</span></a>
+<button type="button" id="menu" class="menu" aria-expanded="false" aria-controls="navigation">菜单</button>
+<nav id="navigation" aria-label="主导航"><a href="#home">个人简介</a><a href="#research">研究项目</a><a href="#publications">学术发表</a><a href="#experience">科研经历</a><a href="#education">教育背景</a><a href="#presentations">学术报告</a><a href="index.html" lang="en" hreflang="en" aria-label="英文版">English</a></nav>
+<a class="nav-cv" href="Kai_Shen_Resume.pdf" target="_blank" rel="noopener">英文简历 PDF</a></div>
+</header>
+<main id="main" class="page">
+<section class="hero" id="home">
+<div class="hero-main"><p class="eyebrow">计算机视觉与农业人工智能</p><h1>沈锴<span class="degree"> 博士</span></h1>
+<p class="role">三维视觉与高通量植物表型研究人员</p>
+<p class="intro">我正在积极寻找计算机视觉相关工作机会，尤其是三维视觉、深度学习与图像分析方向。我致力于开发计算机视觉与机器学习方法，从图像、视频及三维点云中提取定量特征。我在佛罗里达大学攻读博士期间，主要研究面向草莓育种的高通量、非破坏性植物表型测量技术。</p>
+<div class="actions"><a class="primary" href="#research">查看研究项目</a><a class="secondary" href="https://scholar.google.com/citations?user=2e5dTNsAAAAJ&amp;hl=en" target="_blank" rel="noopener">谷歌学术</a><a class="text-link" href="Kai_Shen_Resume.pdf" download>下载英文简历</a></div>
+</div>
+
+</section>
+<div class="interests"><strong>研究方向</strong><div><span>计算机视觉</span><span>三维重建</span><span>深度学习</span><span>植物表型组学</span><span>点云处理</span></div></div>
+<section id="research" class="section">
+<div class="section-heading"><div><p class="eyebrow">代表性研究</p><h2>研究项目</h2></div><p>从田间图像采集到植物表型性状的量化。</p></div>
+<article class="project"><a class="project-image" href="plantsegflow-figure3.png" target="_blank" rel="noopener" aria-label="查看 PlantSegFlow 土壤背景去除图"><img src="plantsegflow-figure3.png" alt="图3：利用深度直方图及处理前后的深度图和 RGB 图像进行土壤背景去除"></a><div><p class="meta">2026 · CVPR</p><h3>PlantSegFlow：零样本植物分割与跟踪</h3><p>利用深度信息引导视觉基础模型，并结合基于种植行的运动跟踪，在无需额外模型训练的情况下从田间视频中识别单株植物，支持大规模表型性状提取。</p><div class="tags"><span>基础模型</span><span>视频跟踪</span><span>图像分割</span></div><a class="paper-link" href="#pub-plant">相关论文</a></div></article>
+<article class="project"><a class="project-image" href="canopy-reconstruction.jpg" target="_blank" rel="noopener" aria-label="查看三维冠层重建对比图"><img src="canopy-reconstruction.jpg" alt="四种草莓地块三维重建方法的俯视与侧视对比"></a><div><p class="meta">2026 · Smart Agricultural Technology</p><h3>三维冠层重建与生物量估计</h3><p>在地面与无人机成像平台上比较运动恢复结构（SfM）、神经辐射场（NeRF）及三维高斯泼溅（3DGS）方法，用于非破坏性生物量估计；开发基于分层的冠层体积提取方法及数据驱动的参数优化算法。</p><div class="tags"><span>SfM</span><span>NeRF</span><span>3DGS</span><span>UAV</span></div><a class="paper-link" href="#pub-canopy">相关论文</a></div></article>
+<article class="project"><a class="project-image" href="fruit-completion-figure10.png" target="_blank" rel="noopener" aria-label="查看图10：PCN 与 P2C 果实点云补全对比"><img src="fruit-completion-figure10.png" alt="图10：三种形状完整度下田间不完整点云、PCN 和 P2C 预测结果及实验室完整参考点云的定性对比"></a><div><p class="meta">审稿中</p><h3>自监督三维果实点云补全</h3><p>基于田间采集的不完整点云重建受遮挡的草莓果实，以提高果实体积与重量估计精度。利用田间与实验室配对的三维模型定量评估形状补全效果。</p><div class="tags"><span>点云补全</span><span>自监督学习</span><span>果实重量估计</span></div><a class="paper-link" href="#presentations">学术会议报告</a></div></article>
+</section>
+<section id="publications" class="section">
+<div class="section-heading"><div><p class="eyebrow">科研成果</p><h2>学术发表</h2></div><div class="filters" role="group" aria-label="筛选论文"><button class="filter active" data-filter="all" aria-pressed="true">全部</button><button class="filter" data-filter="first" aria-pressed="false">第一作者</button></div></div>
+<div class="pub-list" id="pub-list">
+<article class="publication" data-first="true" id="pub-plant"><span class="year">2026</span><div><h3>PlantSegFlow：基于深度引导的田间视频单株植物零样本分割与跟踪</h3><p><strong>Shen, K.</strong>, Zhou, X., Daggubati, S., Wang, X., Ji, L., Choi, D., &amp; Ilodibe, U. D.</p><p class="venue">IEEE/CVF 计算机视觉与模式识别会议（CVPR）研讨会</p><a class="scholar" href="https://openaccess.thecvf.com/content/CVPR2026W/V4A/html/Shen_A_Field-based_Plant_Video_Segmentation_Pipeline_FPVSP_for_Off-line_Plant_CVPRW_2026_paper.html" target="_blank" rel="noopener">论文</a></div></article>
+<article class="publication" data-first="true" id="pub-canopy"><span class="year">2026</span><div><h3>基于无人机的三维冠层重建用于草莓生物量非破坏性估计：SfM、NeRF 与高斯泼溅方法比较</h3><p><strong>Shen, K.</strong>, Wang, X., Contreras, A. B., Ji, L., Dalid, C., Zheng, C., et al.</p><p class="venue">Smart Agricultural Technology, 102649</p><a href="https://www.sciencedirect.com/science/article/pii/S2772375526008737" target="_blank" rel="noopener">论文</a></div></article>
+<article class="publication" data-first="true"><span class="year">2025</span><div><h3>北方硬壳蛤（Mercenaria mercenaria）高通量三维表型测量与重量预测</h3><p><strong>Shen, K.</strong>, Wang, X., Gao, K., Yee, J., McDonald, P., &amp; Yang, H.</p><p class="venue">Smart Agricultural Technology, 10, 100840</p><a href="https://www.sciencedirect.com/science/article/pii/S2772375525000735" target="_blank" rel="noopener">论文</a></div></article>
+<article class="publication" data-first="false"><span class="year">2024</span><div><h3>利用英国生物样本库眼底图像，通过深度学习预测现患与新发帕金森病</h3><p>Tran, C., <strong>Shen, K.</strong>, Liu, K., Ashok, A., Ramirez-Zamora, A., Chen, J., et al.</p><p class="venue">Scientific Reports, 14, 3637</p><a href="https://www.nature.com/articles/s41598-024-54251-1" target="_blank" rel="noopener">论文</a></div></article>
+<article class="publication" data-first="false"><span class="year">2024</span><div><h3>利用地理空间工具与无人机多光谱影像估计草莓冠层结构参数及分析生长情况</h3><p>Zheng, C., Abd-Elrahman, A., Whitaker, V. M., Wang, X., Dalid, C., &amp; <strong>Shen, K.</strong></p><p class="venue">Computers and Electronics in Agriculture, 226, 109440</p><a href="https://scholar.google.com/scholar?q=Strawberry+canopy+structural+parameters+estimation+and+growth+analysis+from+UAV+multispectral+imagery" target="_blank" rel="noopener">查找论文</a></div></article>
+<article class="publication" data-first="false"><span class="year">2024</span><div><h3>人工智能与机器学习辅助的近红外及光学生物传感技术用于植物表型分析</h3><p>Wang, X., Zhou, X., Ji, L., &amp; <strong>Shen, K.</strong></p><p class="venue">Machine Learning and Artificial Intelligence in Chemical and Biological Sensing, pp. 203–225 · Elsevier</p><a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443220012000081" target="_blank" rel="noopener">书籍章节</a></div></article>
+<article class="publication" data-first="false"><span class="year">—</span><div><h3>融合地面与空中图像的草莓匍匐茎深度学习检测</h3><p>Zhou, X., Wang, X., Ji, L., Daggubati, S., <strong>Shen, K.</strong>, &amp; Whitaker, V. M.</p><p class="venue">Smart Agricultural Technology, 12, 101290</p><a href="https://www.sciencedirect.com/science/article/pii/S2772375525005210" target="_blank" rel="noopener">论文</a></div></article>
+</div></section>
+<section id="experience" class="section">
+<div class="section-heading"><div><p class="eyebrow">研究背景</p><h2>科研经历</h2></div></div>
+<div class="timeline"><article><div class="time">2023 – 2026</div><div><h3>佛罗里达大学</h3><p class="sub">研究助理 · 导师：Xu Wang 博士</p><h4>人工智能驱动的草莓育种三维表型提取</h4><ul><li>开发并集成室内、地面及无人机成像平台，实现草莓高通量表型测量。</li><li>基于视觉基础模型开发零样本视频分割与跟踪流程，无需额外训练，在评估的田间视频中成功识别全部（100%）植株。</li><li>实现并对比评估运动恢复结构（SfM）、神经辐射场（NeRF）和三维高斯泼溅（3DGS）等草莓田间三维重建方法。</li><li>开发基于分层的冠层体积提取算法及数据驱动的参数优化方法，植株体积估计达到 R² = 0.95，RMSE = 1.47 mL。</li><li>开发自监督三维点云补全框架，重建部分遮挡的草莓果实，实现田间条件下非破坏性果实重量估计。</li></ul></div></article><article><div class="time">2021 – 2022</div><div><h3>佛罗里达大学 · SMILE 实验室</h3><p class="sub">研究助理 · 导师：Ruogu Fang 博士</p><h4>基于眼底图像的帕金森病早期诊断</h4><ul><li>对眼底图像进行预处理并构建分类模型，保障数据质量。</li><li>主导基于深度学习的图像质量筛选模型开发，辅助帕金森病早期诊断。</li><li>评估并比较多种深度学习方法，通过参数微调提升模型准确率。</li><li>参与研究文档编写，完整、清晰地记录研究方法、结果与发现。</li></ul></div></article><article><div class="time">2020 – 2021</div><div><h3>中国科学院大学</h3><p class="sub">研究助理 · 导师：Chen Chen 博士</p><h4>行人重识别</h4><ul><li>系统调研行人重识别领域文献，为研究与算法开发提供依据。</li><li>在 Market-1501 数据集上实现基于图的方法，对行人重识别结果重新排序，提升识别准确率与性能指标。</li></ul></div></article></div>
+</section>
+<section id="education" class="section"><div class="section-heading"><div><p class="eyebrow">学术教育</p><h2>教育背景</h2></div></div><div class="timeline education"><article><div class="time">2023 – 2026</div><div><h3>佛罗里达大学</h3><p>农业与生物工程博士</p><p class="sub">植物表型组学 · 美国佛罗里达州盖恩斯维尔</p></div></article><article><div class="time">2021 – 2023</div><div><h3>佛罗里达大学</h3><p>电气工程硕士</p><p class="sub">医学影像人工智能 · 美国佛罗里达州盖恩斯维尔</p></div></article><article><div class="time">2017 – 2020</div><div><h3>加州大学圣迭戈分校</h3><p>电气工程学士</p><p class="sub">美国加利福尼亚州圣迭戈</p></div></article></div></section>
+<section id="presentations" class="section"><div class="section-heading"><div><p class="eyebrow">学术交流</p><h2>学术会议报告</h2></div></div>
+<div class="talks"><article><span class="year">2026</span><div><h3>基于零样本分割与运动特征的田间植物视频分割流程（FPVSP）及离线单株跟踪</h3><p>海报展示 · CVPR 农业视觉研讨会 · 美国科罗拉多州丹佛</p></div></article><article><span class="year">2026</span><div><h3>基于自监督三维点云补全的草莓产量估计</h3><p>口头报告 · 农业人工智能会议 · 美国北卡罗来纳州罗利</p></div></article><article><span class="year">2025</span><div><h3>面向草莓产量估计的不完整三维果实模型自监督补全</h3><p>美国农业与生物工程师学会（ASABE）年度国际会议</p></div></article><article><span class="year">2024</span><div><h3>面向草莓育种的果实颜色与形状多组学研究</h3><p>海报展示 · AI Day · 美国佛罗里达州盖恩斯维尔</p></div></article><article><span class="year">2024</span><div><h3>基于精准三维表型测量的草莓生物量估计</h3><p>海报展示 · ASABE 年度国际会议 · 美国加利福尼亚州阿纳海姆</p></div></article><article><span class="year">2023</span><div><h3>基于三维表型测量的北方硬壳蛤鲜重高通量预测</h3><p>海报展示 · 佛罗里达农业博览会 · 美国佛罗里达州 Wimauma · 一等奖</p></div></article></div></section>
+<section class="section final-section"><div><h2>荣誉与奖项</h2><ul class="plain-list"><li><strong>佛罗里达农业博览会海报竞赛一等奖</strong><span>2023</span></li><li><strong>佛罗里达大学农业与生物工程系补充奖学金</strong><span>2023–2026</span></li></ul></div><div><h2>专业技能与证书</h2><ul class="plain-list"><li>美国联邦航空管理局（FAA）认证无人机飞手 · 无人机操作与任务规划</li><li>计算机视觉、图像分析、深度学习、三维重建</li><li>中文（母语），英语（熟练）</li></ul></div></section>
+<section id="contact" class="contact-section"><div><h2>联系我</h2><p>欢迎联系我，交流科研合作与计算机视觉相关工作机会。</p></div><a class="primary" href="mailto:sungan1109@gmail.com">发送邮件</a></section>
+</main>
+<footer class="footer"><div><span>© 2027 沈锴 (Kai Shen)</span><a href="#home">返回顶部</a></div></footer>
+<script src="script.js"></script>
+</body></html>
